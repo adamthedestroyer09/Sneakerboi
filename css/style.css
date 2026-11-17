@@ -1,1 +1,37 @@
-/* Här skrivs all din CSS */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+header {
+    background-color: rgba(43, 112, 186, 1);
+    color: white;
+    height: 300px;
+    padding: 40px;
+}
+nav {
+background-color: grey;
+color: white;
+display: flex;
+justify-content: center;
+gap: 40px;
+padding: 20px;
+}
+nav a {
+    color: white;
+    text-decoration:black;
+    font-size: 18px;
+}
+.grid1 {
+display: grid;
+grid-template-columns:2fr 1fr 1fr;
+gap: 10px;
+margin: 20px ;
+height: 200px;
+}
+
+.grid1 div {
+    background-color: lightblue;
+    padding: 20px;}
+.grid1{
+    box-sizing: border-box;}

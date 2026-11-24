@@ -19,7 +19,7 @@ padding: 20px;
 }
 nav a {
     color: white;
-    text-decoration:black;
+    text-decoration: none;
     font-size: 18px;
 }
 .grid1 {
@@ -35,3 +35,24 @@ height: 200px;
     padding: 20px;}
 .grid1{
     box-sizing: border-box;}
+
+.grid2 {
+display: grid;
+grid-template-columns: 1fr 1fr 1fr;
+grid-template-rows: 1fr 1fr 1fr;
+gap: 10px;
+margin:20px;
+height: 250px;
+width: auto;
+
+}
+
+.ruta4, .ruta5 {
+    grid-row: 1 / 4;
+}
+
+.grid2 div { 
+    background-color: lightblue;
+    padding: 20px;
+    box-sizing: border-box;
+}

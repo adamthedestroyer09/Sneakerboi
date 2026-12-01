@@ -3,12 +3,20 @@ body {
     font-family: Arial, sans-serif;
     background-color: white;
 }
+
 header {
+    width: 100%;
+    height: auto;
+    padding: 0;
     background-color: rgba(43, 112, 186, 1);
-    color: white;
-    height: 300px;
-    padding: 40px;
 }
+
+header img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
 nav {
 background-color: grey;
 color: white;
@@ -56,3 +64,4 @@ width: auto;
     padding: 20px;
     box-sizing: border-box;
 }
+

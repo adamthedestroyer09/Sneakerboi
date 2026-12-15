@@ -117,7 +117,21 @@ text-align: center;
         font-weight: bold;
     }
 
-/* Kollektionssidan - Cards */
+/* Kollektionssidan - Cardlayout */
+
+.kollektion-header {
+    background: linear-gradient(120deg, #173A63, #2B70BA);
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 5px solid #A9D9EA;
+}
+.kollektion-header h2 {
+    font-size: 18px;
+    font-weight: normal;
+    letter-spacing: 4px;
+    color: #D5E9FF;
+    margin-top: 12px;
+}
 
 .container {
     display: grid;
@@ -142,21 +156,52 @@ object-fit: cover;
 }
 
 .card h2 {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    color: #173A63;
     font-size: 24px;}
-.card p {
-    font-size: 16px;}
 
-.card img {
-    background-color: ;
-    height: ;
-    margin-bottom: auto;
-    background-size: cover ;
+    .card p {
+        color: #374B5C;
+        font-size: 16px;}
+.card-knapp{
+    display: inline-block;
+    background-color: #ffffff;
+    padding: 12px 20px;
+    border-radius: 7px;
+    font-weight: bold;
+    margin-top: 10px;
 }
 
+.rubrik {
+text-align: center}
+.rubrik + h2 {
+    text-align: center;}
+.rubrik {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    font-size: 42px;
+    letter-spacing: 3px;
+    margin: 0;
+    text-transform: uppercase;
+    color: white;}
+.rubrik h2{ 
+font-size: 18px;
+font-weight: normal;
+letter-spacing: 4px;
+color: #D5E9FF;
+margin-top: 12px;}
+
+.sidrubrik {
+    text-align: center;
+    color: #173A63;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    margin-top: 40px;}
+.sidrubrik + p {
+    text-align: center;
+}
 .card {
-    border: 1px solid #fffdfd;
-    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
-    transition: 0.3s;
+border: 1px solid #fffdfd;
+box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+transition: 0.3s;
 }
 
 .card:hover {
@@ -165,10 +210,75 @@ border-bottom: 5px solid lightblue;
 box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
 }
 
+/* Design & Material sidan - informatin om material osv */
+.design-header {
+    background: linear-gradient(120deg, #173A63, #2B70BA);
+    text-align: center;
+    padding: 35px 20px;
+    border-bottom: 5px solid #A9D9EA;
+}
 
+.design-header h1 {
+    color: white;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    font-size: 42px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin: 0;
+}
 
+.design-header h2 {
+    color: #D5E9FF;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    font-size: 20px;
+    font-weight: normal;
+    letter-spacing: 3px;
+    margin: 12px 0 0;
+}
 
+.design-page {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
 
+.grid-design {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 30px;
+margin: 40px;
+align-items: center;
+}
 
+.design-image img{
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block
+}
 
-    
+.grid-material {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 30px;
+margin: 40px;
+align-items: center;}
+
+.material-image img{
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block
+}
+
+.design-text h2, .material-text h2 {
+    color: #173A63;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    font-size: 32px;}
+.design-text p, .material-text p {
+    color: #374B5C;
+    font-size: 18px;
+    line-height: 1.7;}
